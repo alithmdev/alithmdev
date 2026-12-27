@@ -1,23 +1,50 @@
 # Ali Ibrahim
 
-I’m the founder of [Alithm](https://alithm.dev/).
+I'm the founder of [Alithm](https://alithm.dev/). We make apps that work on your own device: no account, nothing uploaded, and the code is open.
 
-## [AgentLore](https://github.com/alithmdev/agentlore)
+## Free Resume
 
-When I start a new chat, I want to know what’s settled, what’s still open and where to pick up.
+Write your resume and see the real page while you type. Six designs, cover letters, a version for each job, and a PDF without a payment at the end.
 
-AgentLore is an open-source tool for keeping project decisions and work logs in local Markdown files. You can search them from the terminal or connect a coding agent through MCP.
+<a href="https://alithm.dev/resume/"><img src="pictures/resume.webp" width="900" alt="Free Resume: typing a name puts it on a sheet of paper, which turns from design to design and opens in the editor"></a>
 
-Here’s what that looks like in the sample project.
+**[Open the app](https://alithm.dev/resume/)** or [see the code](https://github.com/alithmdev/free-resume)
 
-- **Decided** · [Use SQLite](https://github.com/alithmdev/agentlore/blob/main/examples/sample-vault/decisions/0001-use-sqlite-for-local-storage.md) so the app can keep its data in one file without asking users to set up a database.
-- **Proposed** · [Move long exports to a background worker](https://github.com/alithmdev/agentlore/blob/main/examples/sample-vault/decisions/0003-use-a-background-worker-for-exports.md) so the command line stays responsive.
-- **Next** · [Add the export command](https://github.com/alithmdev/agentlore/blob/main/examples/sample-vault/journal/2026-12-23.md), according to the work log.
+## AgentLore
 
-[Walk through the example](https://github.com/alithmdev/agentlore#readme) · [See the release](https://github.com/alithmdev/agentlore/releases/tag/v0.1.0)
+When I start a new chat with a coding agent, I want to know what's settled, what's still open and where to pick up. AgentLore keeps that in Markdown files next to the project. You see it in a small app, and your agent reads the same files.
 
-## In development at Alithm
+<a href="https://github.com/alithmdev/agentlore#readme"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="pictures/agentlore-dark.png">
+  <img src="pictures/agentlore-light.png" width="900" alt="AgentLore: the next step from the log on top, open and settled decisions below">
+</picture></a>
 
-Alithm’s [work in progress](https://alithm.dev/#products) includes tools to review and undo a coding agent’s edits, plus research and reporting workflows that hand decisions back to people.
+**[Set it up](https://github.com/alithmdev/agentlore#install)** or [walk through a sample project](https://github.com/alithmdev/agentlore/tree/main/examples/sample-vault)
 
-[LinkedIn](https://www.linkedin.com/in/ali-ibrahim-94a05834a/) · [ali@alithm.dev](mailto:ali@alithm.dev)
+## Small tools
+
+Each one does a single job on one page.
+
+| | |
+|---|---|
+| **[Scam Check](https://alithm.dev/scam-check)** | Paste a strange text or email and see the warning signs. [Code](https://github.com/alithmdev/scam-check) |
+| **[Small Photo](https://alithm.dev/small-photo)** | Makes photos fit under a size limit and takes out the hidden location. [Code](https://github.com/alithmdev/small-photo) |
+| **[Cancel By](https://alithm.dev/cancel-by)** | The last safe day to cancel a free trial, with reminders for your calendar. [Code](https://github.com/alithmdev/cancel-by) |
+| **[Forever QR](https://alithm.dev/forever-qr)** | A QR code that no company can switch off. [Code](https://github.com/alithmdev/forever-qr) |
+| **[Site Check](https://alithm.dev/site-check)** | Finds dead quote buttons and wrong phone numbers on a small business website. [Code](https://github.com/alithmdev/site-check) |
+| **[Fake Green](https://alithm.dev/fake-green)** | Shows if an AI fixed the code or just made the tests easier. [Code](https://github.com/alithmdev/fake-green) |
+
+## Latest releases
+
+<!-- latest:start -->
+- [Free Resume 0.1.0](https://github.com/alithmdev/free-resume/releases/tag/v0.1.0), December 27, 2026
+- [Forever QR 0.1.0](https://github.com/alithmdev/forever-qr/releases/tag/v0.1.0), December 26, 2026
+- [Scam Check 0.1.0](https://github.com/alithmdev/scam-check/releases/tag/v0.1.0), December 26, 2026
+- [Cancel By 0.1.0](https://github.com/alithmdev/cancel-by/releases/tag/v0.1.0), December 26, 2026
+- [Fake Green 0.1.0](https://github.com/alithmdev/fake-green/releases/tag/v0.1.0), December 26, 2026
+- [Site Check 0.1.0](https://github.com/alithmdev/site-check/releases/tag/v0.1.0), December 26, 2026
+<!-- latest:end -->
+
+What should we build next? [Suggest something or vote](https://github.com/alithmdev/ideas/discussions/categories/ideas).
+
+[alithm.dev](https://alithm.dev/) · [LinkedIn](https://www.linkedin.com/in/ali-ibrahim-94a05834a/) · [ali@alithm.dev](mailto:ali@alithm.dev)
