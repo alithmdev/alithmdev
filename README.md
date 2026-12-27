@@ -18,6 +18,14 @@ Put PDFs and iPhone photos on one table, sort the pages, write on them, sign, an
 
 **[Open the app](https://alithmdev.github.io/free-pdf/)** or [see the code](https://github.com/alithmdev/free-pdf)
 
+## Free Photo
+
+Take the background out of photos, make them smaller, and turn iPhone photos into JPG, many at a time. The work happens on your device, not on a server.
+
+<a href="https://alithmdev.github.io/free-photo/"><img src="pictures/photo.webp" width="900" alt="Free Photo: photos on black film strips on a light table, the chosen ones circled in red pencil"></a>
+
+**[Open the app](https://alithmdev.github.io/free-photo/)** or [see the code](https://github.com/alithmdev/free-photo)
+
 ## AgentLore
 
 When I start a new chat with a coding agent, I want to know what's settled, what's still open and where to pick up. AgentLore keeps that in Markdown files next to the project. You see it in a small app, and your agent reads the same files.
