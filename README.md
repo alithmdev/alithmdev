@@ -61,12 +61,12 @@ Each one does a single job on one page.
 ## Latest releases
 
 <!-- latest:start -->
+- [Forever QR 0.2.0](https://github.com/alithmdev/forever-qr/releases/tag/v0.2.0), December 27, 2026
+- [Fake Green 0.2.0](https://github.com/alithmdev/fake-green/releases/tag/v0.2.0), December 27, 2026
+- [Small Photo 0.2.0](https://github.com/alithmdev/small-photo/releases/tag/v0.2.0), December 27, 2026
+- [Cancel By 0.2.0](https://github.com/alithmdev/cancel-by/releases/tag/v0.2.0), December 27, 2026
+- [Scam Check 0.2.0](https://github.com/alithmdev/scam-check/releases/tag/v0.2.0), December 27, 2026
 - [Free Invoice 0.1.1](https://github.com/alithmdev/free-invoice/releases/tag/v0.1.1), December 27, 2026
-- [Free Invoice 0.1.0](https://github.com/alithmdev/free-invoice/releases/tag/v0.1.0), December 27, 2026
-- [Free Photo 0.1.0](https://github.com/alithmdev/free-photo/releases/tag/v0.1.0), December 27, 2026
-- [AgentLore 0.2.0](https://github.com/alithmdev/agentlore/releases/tag/v0.2.0), December 27, 2026
-- [Free PDF 0.1.0](https://github.com/alithmdev/free-pdf/releases/tag/v0.1.0), December 27, 2026
-- [Free Resume 0.1.0](https://github.com/alithmdev/free-resume/releases/tag/v0.1.0), December 27, 2026
 <!-- latest:end -->
 
 What should we build next? [Suggest something or vote](https://github.com/alithmdev/ideas/discussions/categories/ideas).
