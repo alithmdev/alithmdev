@@ -1,6 +1,6 @@
 # Ali Ibrahim
 
-I'm the founder of [Alithm](https://alithm.dev/). We make apps that work on your own device: no account, nothing uploaded, and the code is open.
+I'm the founder of [Alithm](https://alithm.dev/). We make free apps without accounts or ads, and the code is open.
 
 ## Free Resume
 
