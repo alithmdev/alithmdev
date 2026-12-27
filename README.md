@@ -10,6 +10,14 @@ Write your resume and see the real page while you type. Six designs, cover lette
 
 **[Open the app](https://alithm.dev/resume/)** or [see the code](https://github.com/alithmdev/free-resume)
 
+## Free PDF
+
+Put PDFs and iPhone photos on one table, sort the pages, write on them, sign, and save. It works without internet, and your files stay on your device.
+
+<a href="https://alithmdev.github.io/free-pdf/"><img src="pictures/pdf.webp" width="900" alt="Free PDF: three pages and two photos on a green cutting mat, ready to be sorted"></a>
+
+**[Open the app](https://alithmdev.github.io/free-pdf/)** or [see the code](https://github.com/alithmdev/free-pdf)
+
 ## AgentLore
 
 When I start a new chat with a coding agent, I want to know what's settled, what's still open and where to pick up. AgentLore keeps that in Markdown files next to the project. You see it in a small app, and your agent reads the same files.
@@ -37,12 +45,12 @@ Each one does a single job on one page.
 ## Latest releases
 
 <!-- latest:start -->
+- [Free PDF 0.1.0](https://github.com/alithmdev/free-pdf/releases/tag/v0.1.0), December 27, 2026
 - [Free Resume 0.1.0](https://github.com/alithmdev/free-resume/releases/tag/v0.1.0), December 27, 2026
 - [Forever QR 0.1.0](https://github.com/alithmdev/forever-qr/releases/tag/v0.1.0), December 26, 2026
 - [Scam Check 0.1.0](https://github.com/alithmdev/scam-check/releases/tag/v0.1.0), December 26, 2026
 - [Cancel By 0.1.0](https://github.com/alithmdev/cancel-by/releases/tag/v0.1.0), December 26, 2026
 - [Fake Green 0.1.0](https://github.com/alithmdev/fake-green/releases/tag/v0.1.0), December 26, 2026
-- [Site Check 0.1.0](https://github.com/alithmdev/site-check/releases/tag/v0.1.0), December 26, 2026
 <!-- latest:end -->
 
 What should we build next? [Suggest something or vote](https://github.com/alithmdev/ideas/discussions/categories/ideas).
