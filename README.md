@@ -18,6 +18,14 @@ Put PDFs and iPhone photos on one table, sort the pages, write on them, sign, an
 
 **[Open the app](https://alithmdev.github.io/free-pdf/)** or [see the code](https://github.com/alithmdev/free-pdf)
 
+## Free Invoice
+
+Write an invoice, save it as a PDF, and see who still owes you. White is a draft, yellow is sent, pink is paid, like the old carbon copy books.
+
+<a href="https://alithmdev.github.io/free-invoice/"><img src="pictures/invoice.webp" width="900" alt="Free Invoice: an invoice on yellow paper, next to it a book with drafts in white, sent invoices in yellow and paid ones in pink"></a>
+
+**[Open the app](https://alithmdev.github.io/free-invoice/)** or [see the code](https://github.com/alithmdev/free-invoice)
+
 ## Free Photo
 
 Take the background out of photos, make them smaller, and turn iPhone photos into JPG, many at a time. The work happens on your device, not on a server.
