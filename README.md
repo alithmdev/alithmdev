@@ -61,12 +61,12 @@ Each one does a single job on one page.
 ## Latest releases
 
 <!-- latest:start -->
-- [AgentLore 0.4.0](https://github.com/alithmdev/agentlore/releases/tag/v0.4.0), December 28, 2026
-- [Free Invoice 0.5.0](https://github.com/alithmdev/free-invoice/releases/tag/v0.5.0), December 28, 2026
-- [Free PDF 0.5.0](https://github.com/alithmdev/free-pdf/releases/tag/v0.5.0), December 28, 2026
-- [Site Check 0.3.0](https://github.com/alithmdev/site-check/releases/tag/v0.3.0), December 28, 2026
-- [AgentLore 0.3.2](https://github.com/alithmdev/agentlore/releases/tag/v0.3.2), December 28, 2026
-- [Fake Green 0.3.0](https://github.com/alithmdev/fake-green/releases/tag/v0.3.0), December 28, 2026
+- [Free PDF 0.5.3](https://github.com/alithmdev/free-pdf/releases/tag/v0.5.3), December 28, 2026
+- [Free Photo 0.4.0](https://github.com/alithmdev/free-photo/releases/tag/v0.4.0), December 28, 2026
+- [Small Photo 0.3.1](https://github.com/alithmdev/small-photo/releases/tag/v0.3.1), December 28, 2026
+- [Free Invoice 0.6.0](https://github.com/alithmdev/free-invoice/releases/tag/v0.6.0), December 28, 2026
+- [Small Photo 0.3.0](https://github.com/alithmdev/small-photo/releases/tag/v0.3.0), December 28, 2026
+- [Free PDF 0.5.2](https://github.com/alithmdev/free-pdf/releases/tag/v0.5.2), December 28, 2026
 <!-- latest:end -->
 
 What should we build next? [Suggest something or vote](https://github.com/alithmdev/ideas/discussions/categories/ideas).
